@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Kovel</title>
+<link rel="icon" href="assets/kovel-isotipo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/kovel.css">
+</head>
+<body>
+
+<div class="k pagina" id="pagina">
+
+  <div class="wrap nav">
+    <div class="logo"><img class="logo__lockup" src="assets/kovel-lockup.svg" alt="Kovel" width="123" height="36"></div>
+    <nav class="nav__links" aria-label="Principal">
+      <a href="#como">Cómo funciona</a>
+      <a href="#demo">Demo</a>
+      <a class="idioma" href="en.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+      <a class="btn cut btn--chico" href="#contacto">Contacto</a>
+    </nav>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero__texto">
+        <h1>El mismo CV.<br>Otro dato.<br><span class="azul">Otro resultado.</span></h1>
+        <p class="hero__bajada">Kovel audita las decisiones de un ATS y detecta diferencias que pueden ser sesgo, sin abrir el algoritmo.</p>
+        <a class="btn cut" href="#demo">Probar la demo</a>
+      </div>
+      <div class="compo" aria-hidden="true">
+        <div class="compo__losa cut-tl">
+          <div class="compo__velo"></div>
+          <div class="compo__rombos">
+            <span class="rombo"></span><span class="rombo"></span><span class="rombo"></span>
+            <span class="rombo"></span><span class="rombo"></span><span class="rombo"></span>
+            <span class="rombo"></span><span class="rombo rombo--hallazgo flota"></span><span class="rombo"></span>
+            <span class="rombo"></span><span class="rombo"></span><span class="rombo"></span>
+          </div>
+          <div class="scan"></div>
+        </div>
+        <div class="compo__azul cut"></div>
+        <div class="compo__claro"></div>
+        <div class="compo__satelite cut"></div>
+      </div>
+    </section>
+
+    <section class="banda problema">
+      <div class="wrap problema__fila">
+        <p class="problema__cifra">15%</p>
+        <div class="problema__bloque">
+          <p class="problema__texto">de las herramientas de contratación con IA auditadas no cumplió los umbrales de equidad.</p>
+          <p class="fuente">Fuente: Warden AI, State of AI Bias in Talent Acquisition 2025 (informe de una empresa de auditorías).</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="como" id="como">
+      <div class="wrap">
+        <p class="eyebrow">Cómo funciona</p>
+        <h2 class="titulo como__titulo">Auditamos el sistema que filtra. Sin abrirlo.</h2>
+        <ol class="pasos">
+          <li>
+            <p class="paso">01</p>
+            <p class="pasos__nombre">Clonamos CVs</p>
+            <p class="pasos__texto">Cada clon cambia un solo atributo.</p>
+          </li>
+          <li>
+            <p class="paso">02</p>
+            <p class="pasos__nombre">Los pasamos por el ATS</p>
+            <p class="pasos__texto">Con tu puesto y tus requisitos.</p>
+          </li>
+          <li>
+            <p class="paso">03</p>
+            <p class="pasos__nombre">Medimos la diferencia</p>
+            <p class="pasos__texto">Y evaluamos si es estadísticamente significativa.</p>
+          </li>
+          <li class="pasos__ultimo">
+            <p class="paso">04</p>
+            <p class="pasos__nombre">Te alertamos</p>
+            <p class="pasos__texto">Solo lo que se confirma al repetir la prueba.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="banda adelanto">
+      <div class="wrap">
+        <p class="eyebrow">Demo</p>
+        <h2 class="titulo adelanto__titulo">Probalo vos.</h2>
+        <p class="adelanto__texto">Elegí un candidato, cambiale un dato y mirá qué hace un ATS simulado.</p>
+        <a class="btn btn--grande cut" href="#demo">Abrir la demo →</a>
+      </div>
+    </section>
+
+    <section class="cierre cut-tl" id="contacto">
+      <div class="cierre__trama" aria-hidden="true"></div>
+      <div class="wrap cierre__contenido">
+        <h2>Contratar más rápido ya está resuelto. <span class="azul-claro">El próximo desafío es contratar mejor.</span></h2>
+        <p><a class="cierre__mail" href="mailto:informacion.kovel@gmail.com">informacion.kovel@gmail.com</a></p>
+        <div class="cierre__pie">Kovel · 2026</div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div class="k demo" id="pantalla-demo" hidden>
+  <div class="barra">
+    <a class="logo logo--demo" href="#inicio"><img class="logo__lockup" src="assets/kovel-lockup.svg" alt="Kovel" width="109" height="32"></a>
+    <a class="idioma" href="en.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+    <ol class="progreso" id="progreso" aria-label="Progreso"></ol>
+  </div>
+  <main class="demo__cuerpo" id="escena"></main>
+  <div id="capa"></div>
+</div>
+
+<script src="datos/demo.js"></script>
+<script src="js/kovel.js"></script>
+</body>
+</html>
